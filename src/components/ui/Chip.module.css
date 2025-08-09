@@ -1,0 +1,15 @@
+.chip {
+  height: 28px;
+  padding: 0 10px;
+  border-radius: 9999px;
+  border: 1px solid var(--color-border);
+  background: transparent;
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.selected {
+  background: color-mix(in oklab, var(--color-primary) 25%, transparent);
+  border-color: var(--color-primary-strong);
+}
+
